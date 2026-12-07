@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="636" viewBox="0 0 440 636" role="img" aria-labelledby="title desc" lang="en">
+<title id="title">Documented architecture</title>
+<desc id="desc">ADF: single campaign coordinator. Excel / Pandas → ADLS Gen2 → Azure Databricks / PySpark (Apache Spark); Normalize → unique-query manifest → ADF Custom Activity → Azure Batch; Controlled Python / Playwright worker → Observations in ADLS Gen2; Azure Databricks: PySpark + SQL joins → Delta Lake tables on ADLS Gen2; Quality gate → version manifest → OpenPyXL: Excel → human review; Search evidence ≠ compatibility</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L6,3 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" rx="12" fill="#fff"/>
+<text x="220" y="28" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#136954">Documented architecture</text>
+<rect x="12" y="42" width="416" height="30" rx="6" fill="#E8F5F1"/>
+<text x="220" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#136954">ADF: single campaign coordinator</text>
+<rect x="20" y="92" width="400" height="64" rx="8" fill="#F4F9F7" stroke="#136954" stroke-width="1.5"/>
+<text x="220" y="117" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#0F172A">Excel / Pandas → ADLS Gen2</text>
+<path d="M220,156 V175" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="20" y="180" width="400" height="64" rx="8" fill="#F4F9F7" stroke="#136954" stroke-width="1.5"/>
+<text x="220" y="205" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#0F172A">Azure Databricks / PySpark (Apache Spark)</text>
+<text x="220" y="226" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#0F172A">Normalize → unique-query manifest</text>
+<path d="M220,244 V263" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="20" y="268" width="400" height="64" rx="8" fill="#F4F9F7" stroke="#136954" stroke-width="1.5"/>
+<text x="220" y="293" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#0F172A">ADF Custom Activity → Azure Batch</text>
+<text x="220" y="314" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#0F172A">Controlled Python / Playwright worker</text>
+<path d="M220,332 V351" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="20" y="356" width="400" height="64" rx="8" fill="#F4F9F7" stroke="#136954" stroke-width="1.5"/>
+<text x="220" y="381" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#0F172A">Observations in ADLS Gen2</text>
+<text x="220" y="402" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#0F172A">Azure Databricks: PySpark + SQL joins</text>
+<path d="M220,420 V439" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="20" y="444" width="400" height="64" rx="8" fill="#F4F9F7" stroke="#136954" stroke-width="1.5"/>
+<text x="220" y="469" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#0F172A">Delta Lake tables on ADLS Gen2</text>
+<text x="220" y="490" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#0F172A">Quality gate → version manifest</text>
+<path d="M220,508 V527" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="20" y="532" width="400" height="64" rx="8" fill="#F4F9F7" stroke="#136954" stroke-width="1.5"/>
+<text x="220" y="557" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#0F172A">OpenPyXL: Excel → human review</text>
+<text x="220" y="578" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#0F172A">Search evidence ≠ compatibility</text>
+</svg>
